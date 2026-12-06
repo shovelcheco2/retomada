@@ -4,18 +4,22 @@
 [![GNOME](https://img.shields.io/badge/GNOME-50-informational)](#requisitos)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
 
-Extensão do GNOME Shell que replica o "Reabrir janelas ao entrar novamente"
-do macOS. Ao sair ou desligar, marque a opção: no próximo login os apps abrem
-de novo, cada janela no lugar em que estava.
-
 ![Tela de encerrar sessão com a opção Reabrir janelas ao entrar novamente](docs/sair.png)
 
-- Opção na tela de sair, desligar e reiniciar
-- Posição, tamanho, área de trabalho e monitor de cada janela
-- Janelas maximizadas, em tela cheia e minimizadas
-- Janelas lado a lado do Tiling Assistant voltam encaixadas e agrupadas
-- Abas do Terminal e janelas do Arquivos voltam nas mesmas pastas
-- Se a sessão cair (bateria, travamento), oferece reabrir no login seguinte
+## Como funciona
+
+Ao sair ou desligar, marque a opção: no próximo login os apps abrem de novo,
+cada janela no lugar em que estava. A caixa fica como você deixou da última vez.
+
+Cada janela volta com a mesma posição, tamanho, área de trabalho e monitor, e
+maximizada, em tela cheia ou minimizada se estava assim. Janelas encaixadas
+lado a lado pelo Tiling Assistant voltam no mesmo grupo. O Terminal (Ptyxis)
+reabre as abas nas pastas em que estavam, e o Arquivos reabre cada janela na
+mesma pasta.
+
+Se a sessão terminar sem passar pela tela de sair, por falta de bateria ou
+travamento, o próximo login mostra uma notificação para reabrir as janelas.
+Nesse caso vale o último estado salvo, gravado a cada 10 segundos.
 
 ## Instalação
 
@@ -42,35 +46,19 @@ Os dados em `~/.local/state/retomada` ficam.
 
 GNOME Shell 50 (Ubuntu 26.04).
 
-## Uso
+## Limitações
 
-A opção **Reabrir janelas ao entrar novamente** aparece na confirmação de
-sair, desligar e reiniciar, e lembra a última escolha. Com ela marcada, o
-próximo login abre os apps e recoloca as janelas. Cada janela só aparece
-depois de chegar ao lugar dela.
-
-Se a sessão terminar sem passar por essa tela, o login seguinte mostra a
-notificação **A sessão anterior terminou de repente**, com o botão
-**Reabrir janelas**. Nesse caso vale o estado salvo a cada 10 segundos.
-
-### O que volta
-
-| | |
-| --- | --- |
-| Apps abertos | Sim |
-| Posição, tamanho, área de trabalho, monitor | Sim |
-| Maximizada, tela cheia, minimizada | Sim |
-| Encaixes e grupos do Tiling Assistant | Sim |
-| Várias janelas do mesmo app | Sim, pelo título e pela ordem |
-| Abas do Terminal (Ptyxis) | Sim, com **Restaurar sessão** ligado no Ptyxis |
-| Pasta de cada janela do Arquivos | Sim, a da aba ativa |
-| Abas do navegador | Pelo navegador: **Ao iniciar → Continuar de onde parou** |
-| Programas rodando no terminal, documentos não salvos | Não |
-
-Com várias janelas do Terminal, a aba ativa de cada uma volta certa e as
-outras vão para a janela da frente, porque o Ptyxis não informa a janela de
-cada aba. O Arquivos não abre abas pela linha de comando, então volta só a
-aba ativa. Apps sem arquivo `.desktop` não são salvos.
+- As abas do navegador são restauradas pelo próprio navegador. No Chrome e no
+  Brave, ligue **Ao iniciar › Continuar de onde parou**; no Firefox,
+  **Abrir janelas e abas anteriores**.
+- Para as abas do Terminal voltarem, **Restaurar sessão** precisa estar ligado
+  nas preferências do Ptyxis. Com mais de uma janela, só a aba ativa de cada
+  uma volta no lugar certo; as outras vão para a janela da frente, porque o
+  Ptyxis não diz a qual janela cada aba pertence.
+- O Arquivos não abre abas pela linha de comando, então volta só a aba ativa
+  de cada janela.
+- Programas que estavam rodando no terminal e documentos não salvos não voltam.
+- Apps sem arquivo `.desktop` não são salvos.
 
 ## Dados
 
