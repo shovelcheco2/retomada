@@ -9,17 +9,19 @@
 ## Como funciona
 
 Ao sair ou desligar, marque a opção: no próximo login os apps abrem de novo,
-cada janela no lugar em que estava. A caixa fica como você deixou da última vez.
+cada janela no lugar em que estava. A opção continua marcada, ou desmarcada,
+nas próximas vezes.
 
-Cada janela volta com a mesma posição, tamanho, área de trabalho e monitor, e
-maximizada, em tela cheia ou minimizada se estava assim. Janelas encaixadas
+Cada janela volta com a mesma posição, tamanho, área de trabalho e monitor. Se
+estava maximizada, em tela cheia ou minimizada, volta assim. Janelas encaixadas
 lado a lado pelo Tiling Assistant voltam no mesmo grupo. O Terminal (Ptyxis)
 reabre as abas nas pastas em que estavam, e o Arquivos reabre cada janela na
 mesma pasta.
 
 Se a sessão terminar sem passar pela tela de sair, por falta de bateria ou
-travamento, o próximo login mostra uma notificação para reabrir as janelas.
-Nesse caso vale o último estado salvo, gravado a cada 10 segundos.
+travamento, aparece no login seguinte uma notificação para reabrir as janelas.
+Elas voltam como estavam no último salvamento automático, feito a cada 10
+segundos.
 
 ## Instalação
 
