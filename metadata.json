@@ -1,0 +1,15 @@
+{
+  "uuid": "retomada@shovelcheco2.github.io",
+  "name": "Retomada",
+  "description": "Reabre os apps com cada janela no lugar em que estava ao entrar de novo na sessão, como o \"Reabrir janelas ao entrar novamente\" do macOS.",
+  "url": "https://github.com/shovelcheco2/retomada",
+  "shell-version": [
+    "50"
+  ],
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "version": 1,
+  "version-name": "1.0.0"
+}
