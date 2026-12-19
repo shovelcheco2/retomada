@@ -4,7 +4,16 @@
 [![GNOME](https://img.shields.io/badge/GNOME-50-informational)](#requisitos)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
 
+Extensão do GNOME que reabre os apps ao entrar na sessão, com cada janela no
+lugar em que estava, como no macOS.
+
 ![Tela de encerrar sessão com a opção Reabrir janelas ao entrar novamente](docs/sair.png)
+
+- Opção Reabrir janelas ao entrar novamente na tela de sair
+- Cada janela volta no monitor, posição, tamanho e área de trabalho em que estava
+- Janelas maximizadas, em tela cheia, minimizadas ou lado a lado voltam assim
+- Pastas abertas no Arquivos e abas do Terminal voltam também
+- Depois de falta de bateria ou travamento, uma notificação oferece reabrir as janelas
 
 ## Como funciona
 
